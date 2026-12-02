@@ -1,0 +1,23 @@
+DRIVING STUDY HUB (offline)
+===========================
+1. Unzip this folder anywhere (USB stick, Downloads, ...).
+2. Double-click  index.html   (opens in Chrome, Safari, Edge or Firefox). No internet needed.
+
+Inside:
+- 28 lessons (videos + illustrated guides with scroll or single-page view)
+- 8 official Nutheorie theory chapters (with completion tracking & notes)
+- Theory quiz, Traffic Signs gallery & Sign quiz (weak items tracked automatically)
+- 336 Dutch flashcards with audio & mastery tracking
+- Exam-day cheat sheet (click the exam date in the sidebar to customize date & CBR location)
+- Global search across lessons, subtitles, signs, and Dutch vocabulary
+- Portable JSON backup/restore in Notes & Bookmarks to transfer progress between devices
+
+Shortcuts:
+- Search: / or Cmd/Ctrl+K (Esc to clear)
+- Video: Space = play/pause, Left/Right = 10s, J/L = 30s, M = mute, F = fullscreen
+- Quiz: 1-4 = answer, Enter = next
+- Flashcards: Space = flip, Right/K = I know it, Left/A = Again later, S = hear Dutch
+- Zoom viewer: Click any guide page to zoom; use Left/Right or buttons to flip pages
+
+On a phone: copy the whole folder to the phone's files app, or open index.html from a laptop.
+Note: the Dutch 'Hear' button needs a Dutch voice installed on the device.
